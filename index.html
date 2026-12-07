@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dr. Syndrome</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 12px;
+        }
+        button {
+            background: #1677cc;
+            color: white;
+            padding: 12px 25px;
+            border: 0;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dr. Syndrome</h1>
+    <p>Medical Education for Everyone</p>
+
+    <div class="card">
+        <h2>Medical Question Bank</h2>
+        <p>Improve your clinical knowledge.</p>
+        <button onclick="startQuiz()">Start Learning</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function startQuiz() {
+            document.getElementById("message").innerText =
+                "Welcome to Dr. Syndrome!";
+        }
+    </script>
+</body>
+</html>
